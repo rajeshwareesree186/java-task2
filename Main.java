@@ -135,27 +135,19 @@ public class Main {
         // 7. Range Sum Query using Prefix Sum
         // TC: O(n + q), SC: O(n)
 
-        int[][] queries = {
-            {0, 2},
-            {1, 3},
-            {2, 4}
-        };
+        int L = 1;
+        int R = 3;
 
-        for (int i = 0; i < queries.length; i++) {
+        int sum;
 
-            int L = queries[i][0];
-            int R = queries[i][1];
-
-            int sum;
-
-            if (L == 0) {
-                sum = prefix[R];
-            } else {
-                sum = prefix[R] - prefix[L - 1];
-            }
-
-            System.out.println("Range Sum (" + L + "," + R + "): " + sum);
+        // Step 3: Calculate range sum
+        if (L == 0) {
+            sum = prefix[R];
+        } else {
+            sum = prefix[R] - prefix[L - 1];
         }
+
+        System.out.println("Range Sum: " + sum);
 
 
         // 8. Update Prefix Sum
