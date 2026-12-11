@@ -61,7 +61,7 @@ public class Main1 {
 
 
         // 11. PRODUCT OF ARRAY EXCEPT SELF
-        // TC: O(n), SC: O(1) extra space
+        // TC: O(n), SC: O(n) extra space
         // Output array is not counted as extra space.
 
         int[] arr3 = {1, 2, 3, 4};
